@@ -1,16 +1,110 @@
-## Hi there 👋
-
-<!--
-**proharshgrammer/proharshgrammer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+{
+  "version": "1.0.0",
+  "exportedAt": "2026-12-17T11:49:52.049Z",
+  "profile": {
+    "title": "Harsh Sharma",
+    "subtitle": "A passionate JavaScript developer",
+    "currentWork": "an AI-powered stream-clipping pipeline (yt-dlp, WhisperX, Gemini API), local Python/GUI automation tools for enterprise workflows, and scaling Udaan Vidyapeeth (udaanvidyapeeth.com).",
+    "currentLearn": "agentic AI workflows, scalable backend architecture, and optimising local GPU inference for video/audio processing.",
+    "collaborateOn": "full-stack web apps (React, Node.js, PostgreSQL), AI automation tools, and developer productivity or media-processing projects.",
+    "helpWith": "scaling SaaS pipelines, system design best practices, and cost-efficient deployment for AI-heavy workloads.",
+    "ama": "React, Vite, Tailwind CSS, Node.js, Express, PostgreSQL, Firebase, Python automation (pandas, openpyxl, docxtpl), and integrating LLM APIs into real products.",
+    "contact": "coding.harsh2604@gmail.com",
+    "funFact": "I spend my days working on real-world electrical power distribution grids and my nights building full-stack web apps and AI automation tools.",
+    "visitorsBadge": true,
+    "badgeStyle": "flat",
+    "badgeColor": "0e75b6",
+    "badgeLabel": "Profile views",
+    "githubProfileTrophy": true,
+    "githubStats": true,
+    "githubStatsOptions": {
+      "theme": "",
+      "titleColor": "",
+      "textColor": "",
+      "bgColor": "",
+      "hideBorder": false,
+      "cacheSeconds": null,
+      "locale": "en"
+    },
+    "topLanguages": false,
+    "topLanguagesOptions": {
+      "theme": "",
+      "titleColor": "",
+      "textColor": "",
+      "bgColor": "",
+      "hideBorder": false,
+      "cacheSeconds": null,
+      "locale": "en"
+    },
+    "streakStats": true,
+    "streakStatsOptions": {
+      "theme": ""
+    },
+    "devDynamicBlogs": false,
+    "mediumDynamicBlogs": false,
+    "rssDynamicBlogs": false
+  },
+  "links": {
+    "currentWork": "",
+    "collaborateOn": "",
+    "helpWith": "",
+    "portfolio": "",
+    "blog": "",
+    "resume": ""
+  },
+  "social": {
+    "github": "proharshgrammer",
+    "dev": "",
+    "linkedin": "harsh-sharma-apr26",
+    "codepen": "",
+    "stackoverflow": "",
+    "kaggle": "",
+    "codesandbox": "",
+    "fb": "",
+    "instagram": "seeesh_harsh",
+    "twitter": "",
+    "dribbble": "",
+    "behance": "",
+    "medium": "",
+    "youtube": "",
+    "codechef": "",
+    "hackerrank": "",
+    "codeforces": "",
+    "leetcode": "",
+    "topcoder": "",
+    "hackerearth": "",
+    "geeks_for_geeks": "",
+    "discord": "",
+    "rssurl": "",
+    "twitterBadge": false
+  },
+  "support": {
+    "buyMeACoffee": ""
+  },
+  "skills": [
+    "aws",
+    "bash",
+    "css3",
+    "django",
+    "docker",
+    "express",
+    "firebase",
+    "flask",
+    "flutter",
+    "html5",
+    "java",
+    "javascript",
+    "kubernetes",
+    "matlab",
+    "mongodb",
+    "mysql",
+    "nodejs",
+    "ollama",
+    "postgresql",
+    "postman",
+    "python",
+    "react",
+    "reactnative",
+    "typescript"
+  ]
+}
